@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Demo")(type "KiCad")(uri "${KIPRJMOD}/../library/Demo.pretty")(options "")(descr "Synthetic LED indicator"))
+)

@@ -1,0 +1,8 @@
+(footprint "Header_1x02" (version 20240108) (generator "pcbnew")
+    (layer "F.Cu")
+    (property "Reference" "REF**" (at 0 -3 0) (layer "F.SilkS") (effects (font (size 1 1)) ))
+    (property "Value" "Header_1x02" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1)) ))
+    (attr through_hole)
+    (fp_rect (start -1.65 -1.65) (end 1.65 4.19) (stroke (width 0.18) (type default)) (fill none) (layer "F.SilkS") (uuid "6a0c79ed-5f1e-5ae4-9e96-9b0071c80155"))
+    (pad "1" thru_hole rect (at 0 0) (size 1.8 1.8) (drill 0.9) (layers "*.Cu" "*.Mask") (uuid "ff2e0eeb-929d-5998-a076-f2b445506f45"))
+    (pad "2" thru_hole circle (at 0 2.54) (size 1.8 1.8) (drill 0.9) (layers "*.Cu" "*.Mask") (uuid "4d2e4bbd-d578-5ebe-9696-ea4df7a67b4c")))

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kicad-auto-schematic"
+version = "1.14.0"
+description = "Compare KiCad revisions and reconstruct schematics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+kicad-auto = "kicad_auto.cli:main"
+
+[dependency-groups]
+dev = ["ruff>=0.11"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kicad_auto"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src/kicad_auto", "/tests", "/docs", "/tools", "/CHANGELOG.md"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

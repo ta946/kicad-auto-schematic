@@ -1,0 +1,7 @@
+(footprint "TestPoint" (version 20240108) (generator "pcbnew")
+    (layer "F.Cu")
+    (property "Reference" "REF**" (at 0 -3 0) (layer "F.SilkS") (effects (font (size 1 1)) ))
+    (property "Value" "TestPoint" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1)) ))
+    (attr through_hole)
+    (fp_circle (center 0 0) (end 1.5 0) (stroke (width 0.18) (type default)) (fill none) (layer "F.SilkS") (uuid "5871d557-6470-5e2a-8357-6536503a215b"))
+    (pad "1" thru_hole circle (at 0 0) (size 1.8 1.8) (drill 0.9) (layers "*.Cu" "*.Mask") (uuid "c92a3a21-ccbc-51b6-aa37-bf5010c84be5")))

@@ -1,0 +1,52 @@
+(kicad_symbol_lib (version 20241209) (generator "kicad_symbol_editor")
+  (symbol "Input"
+      (pin_numbers hide) (pin_names (offset 0) hide)
+      (exclude_from_sim no) (in_bom yes) (on_board yes)
+      (property "Reference" "J" (at 0 6 0) (effects (font (size 1.6 1.6)) ))
+      (property "Value" "Input" (at 0 -6 0) (effects (font (size 1.6 1.6)) ))
+      (symbol "Input_0_1"
+        (rectangle (start -5.08 5.08) (end 2.54 -5.08) (stroke (width 0.3) (type default)) (fill (type background)))
+        (circle (center 0 2.54) (radius 0.65) (stroke (width 0.3) (type default)) (fill (type none)))
+        (circle (center 0 -2.54) (radius 0.65) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy -3.81 2.54) (xy -1.7 2.54)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy -2.75 1.5) (xy -2.75 3.58)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy -3.81 -2.54) (xy -1.7 -2.54)) (stroke (width 0.3) (type default)) (fill (type none))))
+      (symbol "Input_1_1"
+        (pin passive line (at 5.08 2.54 180) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 1 1)) )))
+        (pin passive line (at 5.08 -2.54 180) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 1 1)) )))))
+  (symbol "Resistor"
+      (pin_numbers hide) (pin_names (offset 0) hide)
+      (exclude_from_sim no) (in_bom yes) (on_board yes)
+      (property "Reference" "R" (at 0 6 0) (effects (font (size 1.6 1.6)) ))
+      (property "Value" "Resistor" (at 0 -6 0) (effects (font (size 1.6 1.6)) ))
+      (symbol "Resistor_0_1"
+        (rectangle (start -5.08 1.9) (end 5.08 -1.9) (stroke (width 0.3) (type default)) (fill (type background))))
+      (symbol "Resistor_1_1"
+        (pin passive line (at -7.62 0 0) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 1 1)) )))
+        (pin passive line (at 7.62 0 180) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 1 1)) )))))
+  (symbol "LED"
+      (pin_numbers hide) (pin_names (offset 0) hide)
+      (exclude_from_sim no) (in_bom yes) (on_board yes)
+      (property "Reference" "D" (at 0 6 0) (effects (font (size 1.6 1.6)) ))
+      (property "Value" "LED" (at 0 -6 0) (effects (font (size 1.6 1.6)) ))
+      (symbol "LED_0_1"
+        (polyline (pts (xy -3.81 2.54) (xy 3.81 2.54) (xy 0 -2.54) (xy -3.81 2.54)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy -3.81 -2.54) (xy 3.81 -2.54)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy 0 2.54) (xy 0 -2.54)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy 4 1) (xy 7 4) (xy 5.4 3.7)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy 7 4) (xy 6.7 2.4)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy 5 -1) (xy 8 2) (xy 6.4 1.7)) (stroke (width 0.3) (type default)) (fill (type none)))
+        (polyline (pts (xy 8 2) (xy 7.7 .4)) (stroke (width 0.3) (type default)) (fill (type none))))
+      (symbol "LED_1_1"
+        (pin passive line (at 0 -5.08 90) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 1 1)) )))
+        (pin passive line (at 0 5.08 270) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 1 1)) )))))
+  (symbol "Probe"
+      (pin_numbers hide) (pin_names (offset 0) hide)
+      (exclude_from_sim no) (in_bom yes) (on_board yes)
+      (property "Reference" "TP" (at 0 6 0) (effects (font (size 1.6 1.6)) ))
+      (property "Value" "Probe" (at 0 -6 0) (effects (font (size 1.6 1.6)) ))
+      (symbol "Probe_0_1"
+        (circle (center 0 0) (radius 1.27) (stroke (width 0.3) (type default)) (fill (type none))))
+      (symbol "Probe_1_1"
+        (pin passive line (at 0 -3.81 90) (length 2.54) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 1 1)) )))))
+)

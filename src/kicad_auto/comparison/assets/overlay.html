@@ -1,0 +1,16 @@
+<p>$note</p>
+<label
+  >View
+  <select id="view">
+    <option value="">Overlay</option>
+    <option value="first">Before</option>
+    <option value="last">After</option>
+  </select></label
+>
+<label>Zoom <input id="zoom" type="range" min="1" max="30" value="1" step=".01" /></label>
+<output id="scale" for="zoom">100%</output>
+<small>Wheel to zoom · Drag to pan · Click to cycle views</small>
+<div id="location" hidden><strong></strong> <button id="back">Back to change</button></div>
+<div id="viewport" tabindex="0" aria-label="Comparison overlay">
+  <div id="art" data-frames="$frames" style="aspect-ratio:$width/$height">$images</div>
+</div>

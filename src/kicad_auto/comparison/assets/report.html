@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>KiCad revision comparison</title>
+    <style>
+      $css
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>$kind comparison</h1>
+      <p><b class="old">Before</b> $before<br /><b class="new">After</b> $after</p>
+      $visual
+      <h2>Changes</h2>
+      $hint
+      <div class="bar">
+        <button id="important">Important only</button><button id="all">Select all</button>
+        <button id="none">Unselect all</button
+        ><label
+          >Search <input id="term" type="search" placeholder="Reference, net, layer…"
+        /></label>
+        <span id="total" aria-live="polite"></span>
+      </div>
+      <div id="fields">$filters</div>
+      <p id="empty" hidden>No rows match the current filters.</p>
+      <table>
+        <colgroup>
+          <col style="width:13%" />
+          <col style="width:13%" />
+          <col style="width:14%" />
+          <col />
+          <col />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Item</th>
+            <th>Field</th>
+            <th>Before</th>
+            <th>After</th>
+          </tr>
+        </thead>
+        <tbody>
+          $rows
+        </tbody>
+      </table>
+      <script>
+        $overlay_js
+      </script>
+      <script>
+        $filters_js
+      </script>
+    </main>
+  </body>
+</html>

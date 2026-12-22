@@ -1,0 +1,266 @@
+:root {
+  color-scheme: dark;
+  --panel: #151f2c;
+  --line: #304155;
+  --accent: #84d4ff;
+  accent-color: var(--accent);
+  scrollbar-color: #50667c #101824;
+}
+body {
+  font: 15px/1.5 system-ui;
+  color: #e2ebf5;
+  background: #0c121c;
+  margin: 3vw auto;
+  padding: 0 3vw;
+  max-width: 1320px;
+}
+h1 {
+  margin: 0;
+}
+p,
+td,
+th {
+  overflow-wrap: anywhere;
+}
+input,
+select {
+  padding: 7px;
+  margin: 5px;
+}
+.old {
+  color: #ff9791;
+}
+.new,
+summary {
+  color: var(--accent);
+}
+.shared {
+  color: #ffe2ff;
+}
+mark {
+  background: #592830;
+  color: #ffc4bf;
+  font-weight: bold;
+}
+td:nth-child(5) mark,
+.pair span:last-child mark {
+  background: #123f5d;
+  color: #ace6ff;
+}
+.gap,
+small,
+#term::placeholder {
+  color: #a4b7cb;
+}
+details {
+  margin-top: 4px;
+}
+summary {
+  cursor: pointer;
+}
+#viewport {
+  max-height: 65vh;
+  overflow: auto;
+  background: #080e17;
+  border: 1px solid var(--line);
+}
+#viewport {
+  overflow-anchor: none;
+  scrollbar-gutter: stable;
+}
+#art {
+  isolation: isolate;
+  position: relative;
+  width: 100%;
+  margin: auto;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+#viewport.panning #art {
+  cursor: grabbing;
+}
+#scale {
+  display: inline-block;
+  min-width: 4em;
+}
+img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.first img:last-of-type,
+.last img:first-of-type,
+.first .after,
+.last .before {
+  display: none;
+}
+.locator {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  border-radius: 10px;
+  border: 3px solid #ffdc66;
+  box-shadow:
+    0 0 0 2px #080e17,
+    0 0 14px #ffdc6680,
+    inset 0 0 0 1px #080e17;
+}
+.locator.before {
+  border-style: dashed;
+}
+#location {
+  margin: 6px 0;
+  color: #ffdc66;
+}
+#back {
+  margin-left: 12px;
+}
+[data-bounds] {
+  cursor: pointer;
+}
+[data-bounds].selected {
+  outline: 2px solid #ffdc66;
+  outline-offset: -2px;
+}
+details div[data-bounds] {
+  padding: 5px;
+  border-bottom: 1px solid var(--line);
+}
+details div[data-bounds]:hover {
+  background: #253b51;
+}
+tr[data-bounds] > th::after {
+  content: "  ⌖";
+  color: var(--accent);
+}
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: var(--panel);
+  text-align: left;
+}
+td,
+th {
+  padding: 9px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+tbody tr:hover {
+  background: #1c2c3e;
+}
+td > div {
+  white-space: pre-wrap;
+  font: 13px/1.5 monospace;
+  max-height: 22em;
+  overflow: auto;
+}
+td.wiring {
+  padding: 0;
+}
+.wiring small {
+  display: block;
+  padding: 6px 9px;
+}
+.pair {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+div.pair:not([hidden]),
+.pair summary,
+.pair section {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.pair summary {
+  color: inherit;
+  position: relative;
+}
+.pair summary > span:first-of-type {
+  padding-left: 26px;
+}
+.expand {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 8px;
+  color: var(--accent);
+  font-style: normal;
+}
+.expand::before {
+  content: "▸";
+}
+.pair[open] .expand::before {
+  content: "▾";
+}
+.pair span:not(.gap) {
+  padding: 8px 9px;
+}
+.pair span + span:not(.gap) {
+  border-left: 1px solid var(--line);
+}
+.pair:hover {
+  background: #253b51;
+}
+thead {
+  position: sticky;
+  top: 0;
+  color: #f1f7ff;
+  background: #24394e;
+}
+#fields {
+  padding: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+#fields div,
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 6px 14px;
+  flex-wrap: wrap;
+}
+#fields b {
+  min-width: 135px;
+}
+#fields label {
+  cursor: pointer;
+}
+input {
+  vertical-align: middle;
+}
+.bar {
+  margin: 10px 0;
+}
+button,
+select,
+#term {
+  border: 1px solid #506781;
+  border-radius: 5px;
+  background: var(--panel);
+  color: inherit;
+}
+button {
+  padding: 7px 12px;
+  color: var(--accent);
+  cursor: pointer;
+}
+button:hover,
+select:hover {
+  background: #253b51;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+#term {
+  min-width: 240px;
+}
+#total {
+  margin-left: auto;
+  font-weight: bold;
+}
